@@ -7,6 +7,10 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ## [Unreleased]
 
+### Security
+
+- Update Next.js, React Server Components, Vite and Cloudflare tooling to patched versions, refresh vulnerable transitive dependencies, and pin Vinext's image-size dependency to its compatible denial-of-service fix.
+
 ### Added
 
 - Commitizen commit prompts, SemVer release preparation and CI checks for commit titles and curated release notes.
